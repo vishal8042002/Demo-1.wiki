@@ -22,3 +22,6 @@ place
 |--|---|--|
 |1|India|2022|
 |2|paris|2023|
+
+
+![image](![my pic](https://user-images.githubusercontent.com/77371188/104406334-1407d100-5585-11eb-80e8-315a9a0b931f.jpg))
